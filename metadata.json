@@ -1,0 +1,7 @@
+{
+  "name": "Zephyr: AI Mental Wellness Companion",
+  "description": "An AI-powered mobile companion for personalized and proactive mental health support, designed for young adults. Zephyr features mood tracking, an empathetic AI chatbot, evidence-based exercises, and an anonymous peer support community, all within a secure and user-friendly interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
